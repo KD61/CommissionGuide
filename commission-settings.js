@@ -23,11 +23,11 @@ window.commissionSettings = {
 
   // 通常価格より低い円単位の整数を入れた項目だけセール表示にする。null は通常価格で表示する。
   saleFees: {
-    base: 6600, // 基本料金
-    character: 2200, // キャラクター追加
-    background: 1320, // 背景
-    variation: 880, // 差分
-    alternative: 3520 // 別パターン
+    base: null, // 基本料金
+    character: null, // キャラクター追加
+    background: null, // 背景
+    variation: null, // 差分
+    alternative: null // 別パターン
   },
 
   // 対応範囲の項目は言語別に引用符で囲んで入力する。配列内の順番で表示する。
@@ -39,7 +39,7 @@ window.commissionSettings = {
   // 掲載する場合は文面を入力して enabled を true にする。
   // **太字** と *斜体* を指定できる。HTMLタグはそのまま文字として表示する。
   announcement: {
-    enabled: true,
+    enabled: false,
     ja: "コミッション案内ページ公開記念！ 料金 **12%オフ**",
     en: "Commission guide launch sale: **12% off**",
     // notes には注記を1項目ずつ入力する。各行の「※」は自動で表示する。
